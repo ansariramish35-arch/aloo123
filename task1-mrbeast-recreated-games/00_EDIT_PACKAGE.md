@@ -8,7 +8,7 @@ render tab hoga jab `source.mp4` + rights confirmation + timecodes milenge.
 
 - **Source URL:** https://www.youtube.com/watch?v=hUYP14z7zOQ (user ne "First Task" diya)
 - **Video:** MrBeast — *I Recreated Video Games in Real Life*, 23:06, uploaded 2026-12-16 (YouTube page, 2026-12-20 fetch)
-- **Local file:** Nahi hai abhi. Sandbox se YouTube download blocked hai (TLS, tested) — file upload karni padegi: is folder mein `source.mp4`
+- **Local file:** Nahi hai abhi (2026-12-20 ko repo + Dropbox dono check kiye — empty). Sandbox se YouTube download blocked hai (TLS, tested) — file upload karni padegi: is folder mein `source.mp4`
 - **Transcript:** Full English transcript page se mila; timestamps nahi mile (caption API fail) — isliye exact in/out baaki hain, locate phrases diye hain. Jhootha timecode nahi banaya gaya.
 - **Dub:** Hindi dub script ready hai (`dub-script.csv`), audio banana baaki hai — Edge-TTS (internet machine par) ya voice artist
 - **Rights:** **NOT CONFIRMED.** Description partners: FortnitePartner, GeminiPartner, BlueShockPartner, RacingforParkinsonsPartner; music extrememusic.com. Sponsor wale hisse clips se bahar rakhe hain.

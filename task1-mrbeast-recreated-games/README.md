@@ -1,10 +1,11 @@
 # TASK 1 — MrBeast: I Recreated Video Games in Real Life (Hindi Dub Clips)
 
 > **Indian viewers ke liye: Hindi audio (dub) + English subtitles (Hindi lines ka English)**
-> Status: **Edit package COMPLETE hai, rendering file ke bina possible nahi.**
-> Do cheez abhi pending hain — (1) source video file is folder mein daalni hai,
-> (2) rights/permission confirmation likh kar dena hai. Iske bina koi clip
-> download/render/publish nahi kiya gaya hai aur nahi kiya jayega.
+> Status: **Edit package COMPLETE hai. Rights user ne confirm kar diye hain
+> (2026-12-20, chat statement — koi alag license document file par nahi hai).**
+> Ab sirf 2 cheezein pending hain — (1) source video file is folder mein
+> "source.mp4" naam se daalni hai, (2) 5 clips ke exact in/out timecodes
+> `timecodes.json` mein bharne hain. Inke bina render nahi hoga.
 > Koi views/viral/income promise nahi hai.
 
 ## Ye folder mein kya hai
