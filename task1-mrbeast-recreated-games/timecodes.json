@@ -1,0 +1,67 @@
+{
+  "note": "HAR CLIP KE in/out SECONDS MEIN BHARNA HAI. Locate phrase YouTube transcript mein search karke moment dhoondho, phir player par exact second note karo. Jab tak null hai, render_clips.sh clip skip karega. Time invention nahi hai.",
+  "source_url": "https://www.youtube.com/watch?v=hUYP14z7zOQ",
+  "source_file": "source.mp4",
+  "clips": [
+    {
+      "id": "01",
+      "label": "MK_FINAL_SHELL_HIT",
+      "locate_phrase": "If anyone has a shell, this is the time to hit me",
+      "in": null,
+      "out": null,
+      "mode": "blurpad",
+      "cover_at": null,
+      "cover_text": "Usne bola shell maaro!",
+      "dub_file": "dub/01_hindi_dub.wav",
+      "subs_file": "subs/01_mk_shell_en.srt"
+    },
+    {
+      "id": "02",
+      "label": "NUKE_AMMO_JOKE",
+      "locate_phrase": "all I am to you, ammo",
+      "in": null,
+      "out": null,
+      "mode": "blurpad",
+      "cover_at": null,
+      "cover_text": "Sniped ho gaya bina khele!",
+      "dub_file": "dub/02_hindi_dub.wav",
+      "subs_file": "subs/02_nuke_ammo_en.srt"
+    },
+    {
+      "id": "03",
+      "label": "AMONGUS_PINKY_REVEAL",
+      "locate_phrase": "pinky swearing",
+      "in": null,
+      "out": null,
+      "mode": "crop",
+      "cover_at": null,
+      "cover_text": "Pinky promise... jhooth tha!",
+      "dub_file": "dub/03_hindi_dub.wav",
+      "subs_file": "subs/03_amongus_pinky_en.srt"
+    },
+    {
+      "id": "04",
+      "label": "MC_PICKAXE_FAIL",
+      "locate_phrase": "never played Minecraft before",
+      "in": null,
+      "out": null,
+      "mode": "blurpad",
+      "cover_at": null,
+      "cover_text": "Pickaxe pe $250K haar sakte hain!",
+      "dub_file": "dub/04_hindi_dub.wav",
+      "subs_file": "subs/04_mc_pickaxe_en.srt"
+    },
+    {
+      "id": "05",
+      "label": "FORTNITE_FRANCE_WINS",
+      "locate_phrase": "pickle versus a hot dog",
+      "in": null,
+      "out": null,
+      "mode": "blurpad",
+      "cover_at": null,
+      "cover_text": "Pickle vs Hot Dog: $250,000!",
+      "dub_file": "dub/05_hindi_dub.wav",
+      "subs_file": "subs/05_fortnite_france_en.srt"
+    }
+  ]
+}

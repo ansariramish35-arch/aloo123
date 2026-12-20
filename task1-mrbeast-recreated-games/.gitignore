@@ -1,0 +1,6 @@
+source.mp4
+clips/*.mp4
+covers/*.jpg
+dub/*.wav
+dub/*.mp3
+!**/.gitkeep

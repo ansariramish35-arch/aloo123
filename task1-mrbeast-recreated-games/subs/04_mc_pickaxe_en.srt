@@ -1,0 +1,23 @@
+1
+00:00:00,400 --> 00:00:03,000
+The right item must go
+in the right order
+
+2
+00:00:03,200 --> 00:00:04,200
+Hammer!
+
+3
+00:00:04,400 --> 00:00:07,000
+No, that's not a hammer.
+That's a pickaxe!
+
+4
+00:00:07,200 --> 00:00:10,800
+They might lose a quarter of a million
+dollars because they don't play Minecraft
+
+5
+00:00:11,000 --> 00:00:14,400
+All three teams crafted their pickaxes,
+but blue team got through first

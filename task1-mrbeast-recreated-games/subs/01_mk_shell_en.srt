@@ -1,0 +1,16 @@
+1
+00:00:00,400 --> 00:00:03,200
+You have to pass me, or you're out
+
+2
+00:00:03,400 --> 00:00:06,400
+If anyone has a shell, now's the time to hit me
+
+3
+00:00:06,600 --> 00:00:08,800
+Oh no! I got hit by a shell!
+
+4
+00:00:09,000 --> 00:00:12,200
+Everyone behind me is out.
+Everyone ahead moves to the next game.

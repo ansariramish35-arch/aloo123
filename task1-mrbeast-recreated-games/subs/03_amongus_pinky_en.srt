@@ -1,0 +1,23 @@
+1
+00:00:00,400 --> 00:00:03,000
+When three players are left,
+the game ends
+
+2
+00:00:03,200 --> 00:00:06,400
+Vote out the imposter and
+everyone still in gets $10,000
+
+3
+00:00:06,600 --> 00:00:09,000
+I'm not the imposter.
+Pinky swear.
+
+4
+00:00:09,200 --> 00:00:10,800
+Rick is eliminated.
+
+5
+00:00:11,000 --> 00:00:14,200
+I have to be honest.
+I was the imposter.
