@@ -93,6 +93,16 @@ karaoke caption styling, dialogue enhancement, and face-tracked reframing
 scripts. This does **not** change the blocked status below — tooling alone
 does not supply a source video or permissions.
 
+**Task 1 update (2026-12-20):** the user supplied a first source URL —
+"First Task": MrBeast, *I Recreated Video Games in Real Life*
+(23:06, uploaded 2026-12-16 per YouTube page). Metadata + full transcript
+were inspected via web fetch (direct download is network-blocked in this
+sandbox; no timestamped captions obtained). A transcript-grounded **draft**
+package with 5 ranked clips is in `TASK1_MrBeast_Recreated_Games.md`. Status
+remains **BLOCKED — Needs permission confirmation** (no MrBeast/clipping
+campaign authorization supplied; sponsor/music/game-IP clearances open;
+local file + verified timecodes still needed before any rendering).
+
 ---
 
 ## Clip Shortlist
