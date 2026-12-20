@@ -1,0 +1,44 @@
+# Reels clipping toolchain — core installs (verified in sandbox, Python 3.11)
+# Install:  bash scripts/install_tools.sh        (creates ./.venv)
+#       or: pip install -r requirements.txt
+
+# --- Downloading authorized sources -------------------------------------
+yt-dlp>=2024.10.7
+
+# --- Transcription (offline speech -> timestamped SRT/VTT/TXT/JSON) -----
+# NOTE: faster-whisper downloads model weights from Hugging Face on first
+# use. Run once on a machine with internet (or pre-place a model folder
+# and pass --model <path> to scripts/transcribe.py).
+faster-whisper>=1.0.3
+
+# --- Video core ----------------------------------------------------------
+imageio-ffmpeg>=0.5.1        # static ffmpeg binary (apt is unreachable in sandbox)
+moviepy==1.0.3               # classic API used by scripts/; pin avoids 2.x API break
+opencv-python-headless>=4.8  # frame checks / reframing (headless = no GUI deps)
+imageio>=2.31
+
+# --- Audio ---------------------------------------------------------------
+librosa>=0.10.1              # loudness / silence / waveform analysis helper
+soundfile>=0.12.1
+
+# --- Subtitles -----------------------------------------------------------
+pysrt>=1.1.2
+webvtt-py>=0.5.1
+
+# --- Covers / images -----------------------------------------------------
+Pillow>=10.0                 # cover-tile composition (scripts/make_cover.py)
+# System ImageMagick `convert` is also used when present.
+
+# --- Data / ML (water-potability project in this repo) -------------------
+numpy>=1.26,<2.0
+pandas>=2.0
+scikit-learn>=1.3
+matplotlib>=3.8
+seaborn>=0.13
+joblib>=1.3
+jupyterlab>=4.0        # notebook deliverable for the project brief
+ipykernel>=6.29
+
+# --- Utilities -----------------------------------------------------------
+tqdm>=4.66
+requests>=2.31

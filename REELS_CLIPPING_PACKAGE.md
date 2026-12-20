@@ -79,6 +79,15 @@ or "best model" would currently be **unsupported** — there is no notebook, no
 results table, and no confusion matrix in this repo to quote. Such claims must
 not be published until the underlying results are supplied and checked.
 
+**Toolchain update (2026-12-20):** the full clipping stack is now installed and
+verified in this sandbox — see `TOOLCHAIN.md` (FFmpeg static build with
+libx264/libass, yt-dlp, faster-whisper, MoviePy/OpenCV, subtitle + cover
+scripts in `scripts/`, plus pandas/scikit-learn/JupyterLab for the project).
+One caveat: faster-whisper's model weights still need a single download from
+an internet-enabled machine (Hugging Face is outside this sandbox's network
+allowlist). This does **not** change the blocked status below — tooling alone
+does not supply a source video or permissions.
+
 ---
 
 ## Clip Shortlist

@@ -1,0 +1,21 @@
+# Optional heavy installs — deliberately NOT installed in this sandbox.
+# Install on a normal dev machine with:  pip install -r requirements-optional.txt
+# (after `bash scripts/install_tools.sh`), following the notes per package.
+#
+# openai-whisper (alternative transcriber, PyTorch-based):
+#   A dry-run here resolved it to torch + the full NVIDIA CUDA 13 stack
+#   (multi-GB) on a 2-CPU, GPU-less sandbox with no usable CUDA device —
+#   redundant with faster-whisper (requirements.txt), which does the same
+#   job on CPU. Locally, prefer CPU-only PyTorch, e.g.:
+#     pip install torch --index-url https://download.pytorch.org/whl/cpu
+#     pip install openai-whisper
+#   Note: its model weights also download from the internet on first use.
+#
+# mediapipe (face/pose tracking for automatic subject reframing):
+#   Attempted here; its import needs the system library libGL.so.1, which
+#   apt cannot install in this sandbox (deb.debian.org unreachable), and
+#   its OpenCV dependency conflicted with the working headless build, so
+#   it was removed again. Locally: install libGL (e.g. apt install libgl1)
+#   and opencv-python-headless, then `pip install mediapipe`.
+openai-whisper>=20240930
+mediapipe>=0.10.9
