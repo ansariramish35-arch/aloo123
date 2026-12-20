@@ -113,6 +113,61 @@ works (no `libGL.so.1` in this sandbox). **Ollama** (needed by AutoClip's
 local-LLM stage): release discovery via the GitHub API works, but the binary
 asset download is blocked here — install locally from ollama.com/download.
 
+## Third pass — downloading, editing, frames, coloring, audio, GitHub-source routes (2026-12-20)
+
+Reproduce with `bash scripts/install_more.sh` (after `install_tools.sh` +
+`install_newgen.sh`). **GitHub question, answered:** `git clone` / sparse
+checkout / `codeload.github.com` from github.com **works** (proven below for
+source code *and* model/image files committed in-tree). What does **not** work
+in this sandbox is downloading *release assets* (`objects.githubusercontent.com`
+redirect → curl exit 35 / TLS EOF), Hugging Face, `storage.googleapis.com`,
+`download.pytorch.org` (measured http_code 000, exit 35), and crates/nimble
+registries. So: build from GitHub source where compilers exist, sparse-clone
+in-tree models, and download binaries/weights locally where neither applies.
+
+Available here: `gcc/g++ 12.2`, `make`, pip-bundled `cmake 4.5.1` (installed
+this pass). Absent: cargo/rustc, go, java, dotnet, docker, Nim.
+
+### Downloading
+| Tool | Version | Verified |
+|---|---|---|
+| `gallery-dl` | 1.32.22 | CLI `--version` OK (use only for authorized/own media) |
+| `instaloader` | 4.16.1 | CLI `--help` OK (own/authorized Instagram media only; Reels often need login) |
+| `edge-tts` | 7.4.2 | CLI `--help` OK; neural voices need Microsoft's endpoint (online use) |
+| `piper-tts` | 1.9.2 | CLI `--help` OK; voice `.onnx` models download separately (Hugging Face — local step) |
+| `yt-dlp` | (pass 1) | Authorized sources only — rights rules in the clipping brief still apply |
+
+### Editing (more) + GitHub-source builds
+| Tool | Result |
+|---|---|
+| `ffmpeg-python` 0.2.0 | Import OK — programmatic filter graphs alongside MoviePy/FFmpeg CLI |
+| **whisper.cpp** (ggml-org, 56,288★) → `.newgen/whisper.cpp` | ✅ **Built from GitHub source** with pip-cmake + g++ (94 s, `-j2`): `build/bin/whisper-cli` runs (encode/decode timings OK). Bundled `models/for-tests-*.bin` are ~0.5 MB CI dummies (empty output on test tone, as expected); real weights via `models/download-ggml-model.sh` online (Hugging Face) |
+| **llama-cpp-python** 0.3.38 | ✅ Built from sdist (needs g++ + pip-cmake on PATH; ~5 min here) and imports. ❌ No usable chat GGUF obtainable here: HF + release assets blocked, and llama.cpp's in-repo `models/ggml-vocab-*.gguf` are tokenizer-only (loading one fails `ValueError: Failed to load model` — tested). Drop any legitimate `.gguf` locally to use it |
+| **auto-editor** (WyattBlue, 6,517★) → `.newgen/auto-editor-src` | ⚠️ Source cloned (46 MB, Nim codebase `src/*.nim`). Building needs the Nim toolchain (absent; nimble registry outside allowlist) and the pip shim's binary download is release-asset-blocked. Its silence-cutting job is covered here by `scripts/cut_silence.py` + ffmpeg-skill `silence.py` |
+| **LosslessCut** (mifi, 47,335★) → `.newgen/losslesscut-src` | ⚠️ Source cloned (14 MB, Electron/TypeScript). Building needs Electron binary downloads (release assets, blocked) + a GUI; locally use official builds or `npm install` online |
+| OpenShot (6,959★) / Shotcut (15,999★) / Kdenlive | ⚠️ Evaluated via GitHub API, **not cloned**: Qt/C++ editors needing MLT/FFmpeg dev libraries via apt (unreachable here) — hundreds of MB to build with no compiler deps available. Locally: official installers/AppImages |
+
+### Frames / detection (incl. the YOLO question)
+- `imagehash` 5.0.3 ✅ — phash/ahash computed on test images (frame dedup / contact-sheet QC).
+- **YOLO/Ultralytics: not installable here, with evidence.** Weights exist only as GitHub *release assets* (`ultralytics/assets` releases — every route found, incl. community ONNX export repos, attaches weights to releases, not commits), which this sandbox cannot download; `pip install ultralytics` pulls PyTorch whose CPU index is blocked (exit 35, measured) and whose PyPI wheel is the multi-GB CUDA stack on a GPU-less box.
+- **Face detection via GitHub tree — works:** official OpenCV Res10-SSD Caffe pair cloned from `opencv/opencv_3rdparty` branch `dnn_samples_face_detector_20170830` (caffemodel SHA1 `15aa726b…` verified against OpenCV's own `models.yml`) + prototxt sparse-cloned from `haroonshakeel/opencv_face_detection`; installed at `.newgen/opencv_face_caffe/`. On ultralytics' in-repo `zidane.jpg` (sparse-cloned to `.newgen/ultralytics-assets/`): **2 faces at 0.997 / 0.764 confidence**. Dead ends documented: the uint8 `.pb` branch fails on current OpenCV (4.11: unsupported `Maximum` layer; 5.1: TF importer removed); `dnn_objdetect_20170827` contains only SqueezeDet/SqueezeNet caffemodels without prototxt.
+- **`scripts/auto_reframe.py --detector {auto,dnn,haar}`** ✅ — DNN-tracked and Haar-tracked modes both verified on a real-face test video (`.newgen/ultralytics-assets/zidane.jpg` loop), honest `CENTER FALLBACK` on faceless testsrc. Haar alone also finds 2 faces in zidane.jpg.
+- **MediaPipe `face_landmarker.task` via GitHub — file obtained, inference still blocked:** sparse-cloned the copy committed in `eryzaimatong/aura` (`web/public/mediapipe/face_landmarker.task`); SHA256 `64184e22…` is byte-identical to Google's pinned float16/1 file, installed to `.newgen/mediapipe-face-task/` and `~/.autoclip/models/` — `autoclip fetch-models` then reports **OK**. But MediaPipe 1.5 Tasks inference here dies on missing system `libEGL.so.1` (apt-blocked): locally `apt install libegl1 libgl1`. (Google's model — for production, download from Google directly.)
+
+### Coloring
+| Tool | Verified |
+|---|---|
+| `colour-science` 0.4.7 | ✅ sRGB→XYZ matrix correct (D65 red/green values) |
+| `scikit-image` 0.26.0 | ✅ `rgb2lab` shape + `adjust_gamma` mean shift on test image |
+| FFmpeg `lut3d` + `scripts/apply_lut.py` | ✅ Generated identity `.cube` test LUT, applied at intensity 1.0 (direct) and 0.6 (blend) — outputs verified. Use only LUTs you made or are licensed for |
+
+### Audio (more)
+| Tool | Verified |
+|---|---|
+| `pedalboard` 0.9.26 | ✅ Gain(-6 dB)+Compressor chain changed test-tone RMS 0.354 → 0.091 |
+| `pydub` 0.25.1 | ✅ WAV load (8000 ms) + MP3 export via `.newgen/bin` FFmpeg on PATH |
+| `noisereduce`/`pyloudnorm` (pass 2) | Speech cleanup + LUFS (already verified) |
+
 ## Still blocked (unchanged by installing tools)
 
 Tooling does not unblock the clipping package itself: there is still **no

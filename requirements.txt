@@ -56,3 +56,19 @@ auto-editor>=29            # silence-cutting shim; binary fetched on first run (
 aiohttp                    # rembg CLI dependency
 watchdog                   # rembg CLI dependency
 filetype                   # rembg CLI dependency
+
+# --- Third pass: downloading / frames / coloring / audio / local-LLM ----
+gallery-dl                 # image/video collection downloading (authorized sources only)
+instaloader                # Instagram downloading for own/authorized media only
+ffmpeg-python              # programmatic ffmpeg filter graphs (module: ffmpeg)
+imagehash                  # perceptual frame/image hashing (dedup, contact-sheet QC)
+colour-science             # colour space conversions / grading math (module: colour)
+scikit-image               # exposure/colour/segmentation utilities (module: skimage)
+pedalboard                 # audio effects chain (gain/compression/EQ) (Spotify)
+pydub                      # audio segment editing (needs ffmpeg on PATH: .newgen/bin)
+edge-tts                   # neural TTS CLI (voices need Microsoft endpoint; online/local use)
+piper-tts                  # offline TTS CLI (voice models download separately)
+cmake                      # pip-bundled CMake (builds whisper.cpp / llama-cpp-python below)
+llama-cpp-python           # local GGUF inference lib; BUILD from sdist needs g++ + cmake
+                           # on PATH first (~5 min CPU build here). No model bundled:
+                           # supply your own .gguf locally (see TOOLCHAIN.md).

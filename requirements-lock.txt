@@ -19,6 +19,8 @@ chardet==7.7.0
 charset-normalizer==3.5.3
 click==8.5.1
 cloudpickle==3.1.3
+cmake==4.5.1
+colour-science==0.4.7
 comm==0.2.3
 contourpy==1.3.3
 ctranslate2==4.9.4
@@ -26,9 +28,12 @@ cycler==0.12.1
 debugpy==1.8.23
 decorator==4.4.2
 defusedxml==0.7.1
+diskcache==5.6.4
+edge-tts==7.4.2
 executing==2.3.0
 faster-whisper==1.2.1
 fastjsonschema==2.22.3
+ffmpeg-python==0.2.0
 filelock==4.7.0
 filetype==1.2.0
 flatbuffers==25.12.19
@@ -36,14 +41,18 @@ fonttools==4.69.1
 fqdn==1.6.0
 frozenlist==1.8.0
 fsspec==2026.9.0
+future==1.0.0
+gallery_dl==1.32.22
 h11==0.16.0
 hf-xet==1.8.2
 httpcore2==2.18.1
 httpx2==2.18.1
 huggingface_hub==2.8.0
 idna==3.22
+ImageHash==5.0.3
 ImageIO==2.38.2
 imageio-ffmpeg==0.8.2
+instaloader==4.16.1
 ipykernel==7.4.0
 ipython==9.19.1
 ipython_pygments_lexers==1.2.0
@@ -69,6 +78,7 @@ kiwisolver==1.5.1
 lark==1.3.1
 lazy-loader==0.6
 librosa==0.11.0
+llama_cpp_python==0.3.38
 llvmlite==0.50.0
 MarkupSafe==3.0.4
 matplotlib==3.11.2
@@ -94,8 +104,11 @@ packaging==26.4
 pandas==3.0.6
 pandocfilters==1.5.1
 parso==0.8.8
+pathvalidate==3.3.1
+pedalboard==0.9.26
 pexpect==4.9.0
 pillow==13.0.0
+piper-tts==1.9.2
 platformdirs==4.16.0
 pooch==1.9.0
 proglog==0.1.12
@@ -107,6 +120,7 @@ psutil==7.2.2
 ptyprocess==0.7.0
 pure_eval==0.2.4
 pycparser==3.12
+pydub==0.25.1
 Pygments==2.21.0
 pyloudnorm==0.2.0
 PyMatting==1.1.16
@@ -115,6 +129,7 @@ pysrt==1.1.2
 pysubs2==1.8.1
 python-dateutil==4.0.0
 python-json-logger==4.2.0
+PyWavelets==1.9.0
 PyYAML==6.0.5
 pyzmq==27.3.0
 rank-bm25==0.2.2
@@ -136,6 +151,7 @@ soundfile==0.14.0
 soupsieve==2.10
 soxr==1.2.0
 stack-data==0.6.3
+tabulate==0.10.0
 terminado==0.19.0
 threadpoolctl==3.8.0
 tifffile==2026.3.3
