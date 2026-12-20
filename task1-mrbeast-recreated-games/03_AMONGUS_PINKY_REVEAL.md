@@ -13,7 +13,7 @@
 |---|---|---|---|
 | Jimmy (rules) | When there's three people left, the game ends... | जब सिर्फ तीन लोग बचेंगे, गेम खत्म होगा | When three players are left, the game ends |
 | Jimmy | Vote the imposter out and everyone still in gets $10K | अगर तुमने इंपोस्टर को वोट करके बाहर किया, तो बचे हुए सबको $10,000 मिलेंगे | Vote out the imposter and everyone still in gets $10,000 |
-| Rick | I'm not the imposter — pinky promise | मैं इंपोस्टर नहीं हूँ। पिंकी प्रॉमिस। | I'm not the imposter. Pinky swear. |
+| Rick | I'm not the imposter — pinky promise | मैं impostor नहीं हूँ। पिंकी प्रॉमिस। | I'm not the imposter. Pinky swear. |
 | Jimmy | Rick is eliminated | रिक बाहर हो गया | Rick is eliminated |
 | Rick (reveal) | I have to be honest... I was the imposter | मुझे सच बताना होगा... मैं ही इंपोस्टर था | I have to be honest. I was the imposter. |
 

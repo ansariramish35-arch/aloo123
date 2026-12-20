@@ -1,6 +1,6 @@
 # Clip 02 — NUKE_AMMO_JOKE (Paintball Nuketown snipe)
 
-**Status: BLOCKED (rights + source file + timecode pending)** | Dub: Hindi | Subtitles: English
+**Status: Rights confirmed by user (2026-12-20). Dub ready (19.6s), SRT aligned. Pending: source file + timecode.** | Dub: Hindi | Subtitles: English
 
 ## A. Summary
 - Idea: Paintball Nuketown mein Jimmy turant snipe ho jata hai — "kya main sirf ammo hoon?" jawab: "tum ammo aur paisa ho."
@@ -12,7 +12,7 @@
 | Speaker | English (source) | Hindi dub | English subtitle |
 |---|---|---|---|
 | Narrator | Since we don't have real guns, we'll be using paintball guns | असली गन नहीं है, इसलिए हम पेंटबॉल गन इस्तेमाल करेंगे | No real guns here, so we're using paintball guns |
-| Jimmy | I just got sniped from across the map! | मुझे मैप के उस पार से स्नाइपर ने मार दिया! | I just got sniped from across the map! |
+| Jimmy | I just got sniped from across the map! | मुझे मैप के उस पार से स्नाइपर ने आउट कर दिया! | I just got sniped from across the map! |
 | Jimmy | Bruh, I didn't even get to play! | यार, मुझे खेलने का मौका ही नहीं मिला! | I didn't even get to play! |
 | Jimmy | Is this all I am to you, ammo? | क्या मैं तुम्हारे लिए सिर्फ एमो हूँ? | Is this all I am to you, ammo? |
 | Opponent | You're ammo and money for me. | तुम मेरे लिए एमो और पैसा हो। | You're ammo and money for me. |

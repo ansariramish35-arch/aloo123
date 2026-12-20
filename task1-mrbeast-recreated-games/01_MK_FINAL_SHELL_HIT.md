@@ -5,14 +5,14 @@
 ## A. Summary
 - Idea: Mario Kart final straightaway — Jimmy kehta hai "ab shell maarne ka time hai", shell lagta hai, peeche wale sab bahar.
 - Kyun strong hai: setup → dare → hit → elimination payoff, kuch seconds mein complete.
-- Dub length: ~12 second (4 lines). Confidence: Medium (transcript strong, visuals/file verify baaki).
+- Dub length: 17.1 second (4 lines; audio generated, SRT aligned). Confidence: Medium (transcript strong, visuals/file verify baaki).
 
 ## Dub script (ye lines Hindi mein dub hongi)
 
 | Speaker | English (source) | Hindi dub | English subtitle |
 |---|---|---|---|
 | Jimmy (setup) | You gotta pass me or you're gonna get out | तुम्हें मुझसे आगे निकलना होगा, वरना तुम बाहर हो जाओगे | You have to pass me, or you're out |
-| Jimmy | If anyone has a shell, this is the time to hit me | जिसके पास भी शेल है, मुझे मारने का सही समय यही है | If anyone has a shell, now's the time to hit me |
+| Jimmy | If anyone has a shell, this is the time to hit me | जिसके पास भी शेल है, अब उसे चलाने का सही समय है | If anyone has a shell, now's the time to fire it |
 | Contestant | Oh no, I got hit by a shell! | ओह नो! मुझे शेल लग गया! | Oh no! I got hit by a shell! |
 | Jimmy | Everyone behind me is now eliminated... | मेरे पीछे वाले सब बाहर हो गए। आगे वाले अगले गेम में जाएँगे। | Everyone behind me is out. Everyone ahead moves on. |
 
