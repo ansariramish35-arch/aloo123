@@ -14,7 +14,7 @@ faster-whisper>=1.0.3
 # --- Video core ----------------------------------------------------------
 imageio-ffmpeg>=0.5.1        # static ffmpeg binary (apt is unreachable in sandbox)
 moviepy==1.0.3               # classic API used by scripts/; pin avoids 2.x API break
-opencv-python-headless>=4.8  # frame checks / reframing (headless = no GUI deps)
+opencv-python-headless>=4.8,<5  # frame checks / reframing; <5: OpenCV 5 dropped CascadeClassifier used by scripts/auto_reframe.py
 imageio>=2.31
 
 # --- Audio ---------------------------------------------------------------
@@ -42,3 +42,17 @@ ipykernel>=6.29
 # --- Utilities -----------------------------------------------------------
 tqdm>=4.66
 requests>=2.31
+
+# --- New-generation additions (2026-12-20 second pass, see TOOLCHAIN.md) -
+# Scene detection. NOTE: scenedetect 0.7.4 metadata requires opencv-python;
+# install_tools.sh normalizes to headless OpenCV afterwards (no libGL here).
+scenedetect==0.7.4
+rembg==2.0.57              # BG removal API for covers; model downloads on first use
+pysubs2>=1.7               # styled ASS subtitles / karaoke (scripts/style_subtitles.py)
+noisereduce>=3.0           # dialogue cleanup (scripts/enhance_audio.py)
+pyloudnorm                 # LUFS measurement
+rank-bm25>=0.2.2           # transcript moment retrieval (scripts/find_moments.py)
+auto-editor>=29            # silence-cutting shim; binary fetched on first run (needs internet)
+aiohttp                    # rembg CLI dependency
+watchdog                   # rembg CLI dependency
+filetype                   # rembg CLI dependency

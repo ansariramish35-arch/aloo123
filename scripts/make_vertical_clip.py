@@ -55,6 +55,8 @@ def main():
     ap.add_argument("--fps", type=int, default=None, help="default: keep source fps")
     ap.add_argument("--burn-subtitles", default=None, help="path to .srt to burn in (if supported)")
     ap.add_argument("--no-audio", action="store_true")
+    ap.add_argument("--loudnorm", action="store_true",
+                    help="single-pass loudnorm to -14 LUFS (TP -1.5, LRA 11)")
     ap.add_argument("--dry-run", action="store_true", help="print ffmpeg command only")
     args = ap.parse_args()
 
@@ -106,6 +108,8 @@ def main():
            "-t", f"{dur:.3f}"] + video_args
     if not args.no_audio:
         cmd += ["-map", "0:a?", "-c:a", "aac", "-b:a", "160k"]
+        if args.loudnorm:
+            cmd += ["-af", "loudnorm=I=-14:TP=-1.5:LRA=11"]
     cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", "18",
             "-pix_fmt", "yuv420p", "-movflags", "+faststart", args.out]
 

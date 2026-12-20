@@ -21,6 +21,12 @@ python3 -m pip install --upgrade pip
 echo ">> Installing core requirements"
 python3 -m pip install -r requirements.txt
 
+echo ">> Normalizing OpenCV to headless 4.11 (scenedetect/mediapipe pull the GUI build,"
+echo "   which needs libGL.so.1 absent in headless sandboxes; OpenCV 5 also dropped"
+echo "   CascadeClassifier used by scripts/auto_reframe.py)"
+python3 -m pip uninstall -y opencv-python opencv-contrib-python 2>/dev/null || true
+python3 -m pip install -q --force-reinstall --no-deps "opencv-python-headless==4.11.0.86" "scenedetect==0.7.4" || true
+
 if [[ "${1:-}" == "--with-optional" ]]; then
   echo ">> Installing optional requirements (heavy)"
   python3 -m pip install -r requirements-optional.txt

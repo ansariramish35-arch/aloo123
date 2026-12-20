@@ -85,7 +85,12 @@ libx264/libass, yt-dlp, faster-whisper, MoviePy/OpenCV, subtitle + cover
 scripts in `scripts/`, plus pandas/scikit-learn/JupyterLab for the project).
 One caveat: faster-whisper's model weights still need a single download from
 an internet-enabled machine (Hugging Face is outside this sandbox's network
-allowlist). This does **not** change the blocked status below — tooling alone
+allowlist). A second new-generation pass (see the "New-generation pass" section
+of `TOOLCHAIN.md`) additionally installed/run-verified: kajisho5/ffmpeg-skill,
+AutoClip (doctor-ready in its isolated venv; needs an LLM key/Ollama locally),
+OpenShorts source (Docker-only), scene detection, BM25 moment retrieval,
+karaoke caption styling, dialogue enhancement, and face-tracked reframing
+scripts. This does **not** change the blocked status below — tooling alone
 does not supply a source video or permissions.
 
 ---
