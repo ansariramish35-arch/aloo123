@@ -56,5 +56,5 @@ bash render_clips.sh 03
 ```
 
 ## I. QC
-- Rights: **FAIL/BLOCKED** · Timecode: **FAIL** · Context: PASS (rules lines ke saath) · Hook/Meaning: PASS · Claims: PASS ($10K in-video prize, attributed) · Subtitles/Cover: NEEDS REVIEW · Music/assets: FAIL/BLOCKED · **Final: BLOCKED**
+- Rights: **CONFIRMED BY USER (2026-12-20)** · Timecode: **FAIL** · Context: PASS (rules lines ke saath) · Hook/Meaning: PASS · Claims: PASS ($10K in-video prize, attributed) · Subtitles/Cover: NEEDS REVIEW · Music/assets: FAIL/BLOCKED · **Final: BLOCKED**
 - Excluded: pinky-cut joke (dub + edit dono se bahar).

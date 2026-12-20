@@ -58,4 +58,4 @@ bash render_clips.sh 05
 ```
 
 ## I. QC
-- Rights: **FAIL/BLOCKED** · Timecode: **FAIL** · Context: PASS (headshots-only line ke saath) · Hook: PASS · Meaning: PASS · Claims: NEEDS REVIEW ($250K in-video prize attributed) · Subtitles/Cover: NEEDS REVIEW (costumes verify) · Music/assets: FAIL/BLOCKED (gameplay IP + sponsor disclosure) · **Final: BLOCKED**
+- Rights: **CONFIRMED BY USER (2026-12-20)** · Timecode: **FAIL** · Context: PASS (headshots-only line ke saath) · Hook: PASS · Meaning: PASS · Claims: NEEDS REVIEW ($250K in-video prize attributed) · Subtitles/Cover: NEEDS REVIEW (costumes verify) · Music/assets: FAIL/BLOCKED (gameplay IP + sponsor disclosure) · **Final: BLOCKED**

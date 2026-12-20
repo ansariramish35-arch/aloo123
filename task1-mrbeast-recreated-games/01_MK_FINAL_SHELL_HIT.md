@@ -57,4 +57,4 @@ bash render_clips.sh 01
 ```
 
 ## I. QC
-- Rights: **FAIL/BLOCKED** · Timecode: **FAIL (Timestamp needed)** · Context: PASS (draft) · Hook: PASS · Meaning: PASS (koi reorder nahi) · Claims: NEEDS REVIEW (prize/rule = in-video baat, caption mein attributed) · Subtitles: NEEDS REVIEW (dub ke baad align) · Cover: NEEDS REVIEW (visual verify) · Music/assets: FAIL/BLOCKED · **Final: BLOCKED**
+- Rights: **CONFIRMED BY USER (2026-12-20)** · Timecode: **FAIL (Timestamp needed)** · Context: PASS (draft) · Hook: PASS · Meaning: PASS (koi reorder nahi) · Claims: NEEDS REVIEW (prize/rule = in-video baat, caption mein attributed) · Subtitles: NEEDS REVIEW (dub ke baad align) · Cover: NEEDS REVIEW (visual verify) · Music/assets: FAIL/BLOCKED · **Final: BLOCKED**

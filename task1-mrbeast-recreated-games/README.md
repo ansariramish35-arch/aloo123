@@ -28,9 +28,9 @@
 ## Aapko sirf 3 steps karne hain
 
 ```text
-STEP 1 — Rights: likh kar confirm karo ki is video ko clip karke Instagram par
-         post karne ki permission hai (kis account par, kya tags/disclosure
-         chahiye). Bina iske publish BLOCKED rahega.
+STEP 1 — Rights: DONE — user ne 2026-12-20 ko confirm kiya hai ki is video ko
+         clip karke post karne ki permission hai. (Account/tags/disclosure
+         publish time par confirm karna — koi document file par nahi dala gaya.)
 
 STEP 2 — Source file: video file is folder mein "source.mp4" naam se daalo.
          (Sandbox se YouTube download nahi hota — tested, TLS blocked.
@@ -63,9 +63,11 @@ STEP 3 — Timecodes: har clip file mein diya gaya English search phrase
 
 ## Blockers (short mein)
 
-- Rights/permission: **NOT CONFIRMED** (MrBeast footage; description mein
+- Rights/permission: **CONFIRMED BY USER (2026-12-20, chat statement).** Koi
+  alag license document file par nahi hai. Description mein
   Fortnite/Gemini/BlueShock/Racing-for-Parkinson's partners + extrememusic hai —
-  sponsor wale hisse clips se bahar rakhe gaye hain, phir bhi disclosure confirm karna hai)
+  sponsor wale hisse clips se bahar rakhe gaye hain; destination account ke
+  tags/disclosure publish se pehle confirm karna baaki hai.
 - Source file: repo mein nahi hai abhi
 - Exact timecodes: transcript se locate phrases diye hain; file milte hi
   player par verify karke `timecodes.json` bharna hai — invention nahi hai

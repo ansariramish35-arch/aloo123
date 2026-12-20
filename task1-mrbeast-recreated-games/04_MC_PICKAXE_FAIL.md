@@ -56,4 +56,4 @@ bash render_clips.sh 04
 ```
 
 ## I. QC
-- Rights: **FAIL/BLOCKED** · Timecode: **FAIL** · Context: PASS (rules + stakes lines) · Hook/Meaning: PASS · Claims: NEEDS REVIEW ($250K in-video prize attributed) · Subtitles: NEEDS REVIEW (shouts verify) · Cover: NEEDS REVIEW · Music/assets: FAIL/BLOCKED · **Final: BLOCKED**
+- Rights: **CONFIRMED BY USER (2026-12-20)** · Timecode: **FAIL** · Context: PASS (rules + stakes lines) · Hook/Meaning: PASS · Claims: NEEDS REVIEW ($250K in-video prize attributed) · Subtitles: NEEDS REVIEW (shouts verify) · Cover: NEEDS REVIEW · Music/assets: FAIL/BLOCKED · **Final: BLOCKED**

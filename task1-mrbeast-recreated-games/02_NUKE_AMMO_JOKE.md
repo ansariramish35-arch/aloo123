@@ -55,5 +55,5 @@ bash render_clips.sh 02
 ```
 
 ## I. QC
-- Rights: **FAIL/BLOCKED** · Timecode: **FAIL** · Context: PASS (paintball line ke saath) · Hook: PASS · Meaning: PASS · Claims: PASS (koi factual claim nahi) · Subtitles/Cover: NEEDS REVIEW (visuals verify) · Music/assets: FAIL/BLOCKED · **Final: BLOCKED**
+- Rights: **CONFIRMED BY USER (2026-12-20)** · Timecode: **FAIL** · Context: PASS (paintball line ke saath) · Hook: PASS · Meaning: PASS · Claims: PASS (koi factual claim nahi) · Subtitles/Cover: NEEDS REVIEW (visuals verify) · Music/assets: FAIL/BLOCKED · **Final: BLOCKED**
 - Extra human review: destination account par paintball markers visible hain — policy check kar lena.
