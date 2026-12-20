@@ -3,4 +3,5 @@ clips/*.mp4
 covers/*.jpg
 dub/*.wav
 dub/*.mp3
+dub/lines/
 !**/.gitkeep
